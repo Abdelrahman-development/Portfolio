@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Ephesis&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: black;
+}
+
+hr {
+    color: white;
+    width: 100%;
+}
+
+/* Header Section */
+.header-section {
+    padding: 40px 80px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-family: "Playwrite AU QLD", cursive;
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: #a020f0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin-top: 100px;
+    flex-wrap: wrap;
+    padding-left: 150px;
+}
+
+.text-content {
+    max-width: 600px;
+}
+
+.text-content p {
+    color: white;
+    font-size: 25px;
+    margin: 0;
+    font-family: "Playwrite AU QLD", cursive;
+}
+
+.text-content h1 {
+    font-size: 55px;
+    margin: 10px 0px;
+    font-weight: 800;
+    color: white;
+}
+
+.text-content h3 {
+    font-weight: 400;
+    font-size: 25px;
+    color: white;
+    line-height: 1.6;
+}
+
+.image-content img {
+    width: 350px;
+    border-radius: 20px;
+    padding-right: 100px;
+}
+
+/* Skills Section */
+.skills-section {
+    text-align: center;
+    padding: 200px 20px;
+}
+
+.skills-section h2 {
+    color: #a020f0;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.skills-section p {
+    font-size: 25px;
+    margin-bottom: 50px;
+    color: rgb(255, 255, 255);
+    padding-bottom: 40px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.skills-grid img {
+    height: 60px;
+}
+
+.skill-item p {
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Projects Section */
+.project-section {
+    text-align: center;
+    padding: 40px;
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    color: #a020f0;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.text-project {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: #131010;
+    box-shadow: 0 0 10px #a020f0bd;
+    border-radius: 10px;
+    width: 300px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.project-card h3 {
+    color: #a020f0;
+    margin: 10px;
+}
+
+.project-card .text-lang {
+    color: #ffffff;
+    margin: 10px;
+    font-size: 16px;
+}
+
+.project-card p {
+    color: #ffffff;
+    margin: 10px;
+}
+
+.project-card img {
+    width: 100%;
+    display: block;
+}
+
+.btn button {
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: #343234;
+    color: white;
+    border: 1px solid #a020f0;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background-color:#a020f0;
+}
+
+.btn a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Contact Section */
+.section-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 700px;
+    padding: 0 150px;
+}
+
+.text-contact {
+    text-align: center;
+    margin: 20px;
+}
+
+.text-contact h2 {
+    font-size: 40px;
+    color: teal;
+    margin-bottom: 5px;
+}
+
+.text-contact p {
+    font-family: "Playwrite AU QLD", cursive;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.icons-contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.icons-contact a {
+    display: inline-block;
+}
+
+.icons-contact button {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    background-color: teal;
+    border: none;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.667);
+    cursor: pointer;
+    margin: 3px;
+}
+
+.icons-contact i {
+    color: white;
+}
+
+.form {
+    width: 300px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.form label {
+    font-size: 18px;
+    color: rgb(37, 36, 36);
+    
+    margin-bottom: 5px;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.send {
+    text-align: center;
+}
+
+.send button {
+    color: white;
+    background-image: linear-gradient(to left, rgb(6, 47, 73), rgb(7, 97, 133));
+    padding: 15px 50px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    
+
+}
+
+.send button:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.icons {
+    padding: 10px;
+    font-size: 20px;
+}
+
+footer a {
+    color: white;
+    margin: 0 10px;
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: teal;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Animations */
+@keyframes myname {
+    0% { content: "|"; }
+    10% { content: "Ab|"; }
+    20% { content: "Abde|"; }
+    30% { content: "Abdelr|"; }
+    40% { content: "Abdelrah|"; }
+    50% { content: "Abdelrahma|"; }
+    60% { content: "Abdelrahman |"; }
+    70% { content: "Abdelrahman Sa|"; }
+    80% { content: "Abdelrahman Sab|"; }
+    90% { content: "Abdelrahman Sabe|"; }
+    100% { content: "Abdelrahman Saber|"; }
+}
+
+.header-content h1::after {
+    content: "";
+    animation: myname 4s infinite linear;
+}
+
+@keyframes image {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0px); }
+}
+
+.skills-grid img {
+    animation: image 2s infinite linear;
+}
+
+@keyframes upDown {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(15px); }
+    100% { transform: translateY(0); }
+}
+
+.icons-contact {
+    animation: upDown 2s infinite ease-in-out;
+}
+
+@keyframes mypersonalimage {
+    0% { transform: translateX(300px); }
+    100% { transform: translateX(0px); }
+}
+
+.image-content img {
+    animation: mypersonalimage 1s ease-in-out forwards;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .header-section {
+        padding: 20px;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        padding-left: 0;
+        margin-top: 50px;
+    }
+
+    .image-content img {
+        width: 250px;
+        padding-right: 0;
+        margin-top: 20px;
+    }
+
+    .section-contact {
+        flex-direction: column;
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .text-content h1 {
+        font-size: 40px;
+    }
+}
